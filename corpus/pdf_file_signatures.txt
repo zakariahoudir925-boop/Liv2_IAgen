@@ -1,0 +1,30 @@
+/home/ubuntu/maintidoc/corpus/documents/famille_automatisation/ABB_ACS_99.pdf:                        PDF document, version 1.4, 4 page(s)
+/home/ubuntu/maintidoc/corpus/documents/famille_automatisation/Siemens_864.pdf:                       PDF document, version 1.4
+/home/ubuntu/maintidoc/corpus/documents/famille_automatisation/eot_crane_operation.pdf:               PDF document, version 1.4, 10 page(s)
+/home/ubuntu/maintidoc/corpus/documents/famille_automatisation/metropt_data_description.pdf:          PDF document, version 1.4, 3 page(s)
+/home/ubuntu/maintidoc/corpus/documents/famille_automatisation/preventive_predictive_maintenance.pdf: PDF document, version 1.5, 8 page(s)
+/home/ubuntu/maintidoc/corpus/documents/famille_automatisation/solar_generation_reference.pdf:        PDF document, version 1.5, 44 page(s)
+/home/ubuntu/maintidoc/corpus/documents/famille_automatisation/thermography_table_1.pdf:              PDF document, version 1.6 (zip deflate encoded)
+/home/ubuntu/maintidoc/corpus/documents/famille_automatisation/thermography_table_2.pdf:              PDF document, version 1.6 (zip deflate encoded)
+/home/ubuntu/maintidoc/corpus/documents/famille_automatisation/wind_generation_reference.pdf:         PDF document, version 1.5 (zip deflate encoded)
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/ABB_IRB_1520_PS_52.pdf:                        PDF document, version 1.4, 6 page(s)
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/ABB_RoboStudio_462.pdf:                        PDF document, version 1.4, 3 page(s)
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/KUKA_KR_300-2_125.pdf:                         PDF document, version 1.4, 125 page(s)
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/KUKA_KR_AGILUS_141.pdf:                        PDF document, version 1.6 (zip deflate encoded)
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/MANIU_112.pdf:                                 PDF document, version 1.5, 13 page(s)
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/OM-Generic_Online-Manual_for_V5.pdf:           PDF document, version 1.3, 48 page(s)
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/Uni_Robots_260.pdf:                            PDF document, version 1.5
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/Uni_Robots_UR15_250.pdf:                       PDF document, version 1.4
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/Uni_Robots_UR30_240.pdf:                       PDF document, version 1.4
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/Uni_Robots_UR5e_250.pdf:                       PDF document, version 1.4
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/air_suspension_report.pdf:                     PDF document, version 1.4, 8 page(s)
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/air_suspension_report_ar.pdf:                  PDF document, version 1.4, 8 page(s)
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/annexe_vanagon_manual_130.pdf:                 PDF document, version 1.3
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/annexe_vanagon_manual_130_numbered.pdf:        PDF document, version 1.7, 136 page(s)
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/annexe_vanagon_manual_30.pdf:                  PDF document, version 1.3, 8 page(s)
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/annexe_vanagon_manual_70.pdf:                  PDF document, version 1.3
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/annexe_vanagon_manual_full.pdf:                PDF document, version 1.6 (zip deflate encoded)
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/annexe_vanagon_manual_single_page.pdf:         PDF document, version 1.3, 1 page(s)
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/e_series_291.pdf:                              PDF document, version 1.4
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/e_series_361.pdf:                              PDF document, version 1.4
+/home/ubuntu/maintidoc/corpus/documents/famille_robots/vehicle_repair_guide.pdf:                      PDF document, version 1.5, 10 page(s)
