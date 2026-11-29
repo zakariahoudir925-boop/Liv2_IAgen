@@ -1,7 +1,7 @@
 # Sommes SHA-256 des fichiers principaux publiés dans Liv2_IAgen
 # Les sommes SHA-256 des 30 PDF du corpus figurent dans corpus/SHA256SUMS.txt.
-a0a484469558f7a920585048c390ea840104990a67084815d160154342a71bf1  docs/L1_MaintiDoc_ESSADEQ-JABER-HOUDIR_Rapport.pdf
-0125ae23bb9e2e4d435f89e4ce5c0b10637967d3a52d71caf6c0c7ffbbaf6681  docs/L2_MaintiDoc_ESSADEQ-JABER-HOUDIR_Rapport.pdf
+9961ff4f7b9be02208168d7e583c24679a3aad43c58efc5e60b98832f59ef72d  docs/L1_MaintiDoc_ESSADEQ-JABER-HOUDIR_Rapport.pdf
+96c4468fac570e62f7df8fa65b759f94c9e4b4208d15a3bca1b6194e6d8fb7f4  docs/L2_MaintiDoc_ESSADEQ-JABER-HOUDIR_Rapport.pdf
 066e09e0f013874a7db604ee52a41e616e42acfae5fde8df4cd9a15f2853c9a5  README.md
 e1334e3df1c0dc93b8019276118784e2a4dd9043f809b0fcc8fe0a04d5d1de3d  corpus/inventaire.csv
 2bdef39e2118c451da97bbe5b31075453aeddc6fda76ac79c846e73f47853f3f  corpus/licences_sources.md
